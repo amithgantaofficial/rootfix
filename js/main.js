@@ -154,7 +154,7 @@
       e.preventDefault();
       var f=new FormData(form);
       var lines=["ROOT - Free Shop Diagnosis","","Name: "+(f.get("name")||"-"),"Business: "+(f.get("business")||"-"),"City: "+(f.get("city")||"-"),"Website / Instagram: "+(f.get("link")||"-"),"Biggest problem: "+(prob||"Not sure yet")];
-      var url="https://wa.me/916301521358?text="+encodeURIComponent(lines.join("\n"));
+      var url="https://wa.me/919490661599?text="+encodeURIComponent(lines.join("\n"));
       var a=$("#wa-open");if(a){a.href=url;a.hidden=false}
       try{window.open(url,"_blank","noopener")}catch(err){}
     });
